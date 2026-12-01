@@ -10,6 +10,5 @@
 | [Images, masks and transparency](images-and-masks.md) | Loading images, the `image_in` and `mask_in` sockets, the outputs and the mask convention |
 | [Widget reference](widget-reference.md) | Every widget, generated from the code |
 | [Testing](testing.md) | `RUN_TESTS.bat` and what the tests cover |
-| [Badges](badges.md) | How the README badges work |
 
 Back to the [README](../README.md).
