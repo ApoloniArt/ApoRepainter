@@ -330,6 +330,12 @@ export function attach(node, ctx) {
     if (val("crop_mode") === "content" && S.resultMeta && S.resultMeta.crop && S.tool === "crop") v = S.resultMeta.crop;
     return { x0: v.left, y0: v.top, x1: S.W - v.right, y1: S.H - v.bottom };
   }
+  function effCrop() {                                      // the real crop: in "content" mode the one the node worked out
+    const v = cropVals(); let g = geometry(S.W || 0, S.H || 0, v.left, v.top, v.right, v.bottom);
+    if (val("crop_mode") === "content" && S.resultMeta && S.resultMeta.crop && S.tool === "crop") g = { ...g, ...S.resultMeta.crop };
+    return g;
+  }
+  S.cropSize = () => { const g = effCrop(); return [g.w2, g.h2]; };            // read by the tests
   function handles() {
     const r = cropRect(), mx = (r.x0 + r.x1) / 2, my = (r.y0 + r.y1) / 2;
     return { nw: [r.x0, r.y0], n: [mx, r.y0], ne: [r.x1, r.y0], e: [r.x1, my], se: [r.x1, r.y1], s: [mx, r.y1], sw: [r.x0, r.y1], w: [r.x0, my] };
@@ -376,7 +382,7 @@ export function attach(node, ctx) {
   function drawCrop(c, cw, ch) {
     const v = S.view, rr = cropRect();
     const [x0, y0] = toScreen(v, rr.x0, rr.y0), [x1, y1] = toScreen(v, rr.x1, rr.y1);
-    const fill = val("outward_fill"), g = geometry(S.W, S.H, cropVals().left, cropVals().top, cropVals().right, cropVals().bottom);
+    const fill = val("outward_fill"), g = effCrop();
     if (fill === "colour" || fill === "background") {            // show what the added area will be filled with
       const col = fill === "colour" ? (val("fill_color") || "#000000") : (S.bgSeen || val("bg_color") || "#ffffff");
       c.save(); c.beginPath(); c.rect(x0, y0, x1 - x0, y1 - y0);
@@ -782,7 +788,7 @@ export function attach(node, ctx) {
     const paint = () => { for (const a of ANCHORS) abtn[a].classList.toggle("on", a === anchor); };
     paint();
     S.exactForm = { anchor: () => anchor, set: (w, h2, a) => { wIn.value = w; hIn.value = h2; if (ANCHORS.includes(a)) anchor = a; paint(); } };
-    S.refreshers.exact = () => { if (document.activeElement !== wIn && document.activeElement !== hIn) { const g = geometry(S.W, S.H, cropVals().left, cropVals().top, cropVals().right, cropVals().bottom); if (S.W) { wIn.value = g.w2; hIn.value = g.h2; } } };
+    S.refreshers.exact = () => { if (document.activeElement !== wIn && document.activeElement !== hIn) { const g = effCrop(); if (S.W) { wIn.value = g.w2; hIn.value = g.h2; } } };
     const apply = mkBtn("Apply size", "Set the four crop values for exactly this size", () => {
       const tw = parseInt(wIn.value, 10), th = parseInt(hIn.value, 10);
       if (!S.W || !(tw >= 1) || !(th >= 1)) { say("Enter a width and a height.", "warn"); return; }
