@@ -28,5 +28,5 @@ Extend the area beyond the transparent background to enable a simple transparent
 
 # Auto-crop [Crop to Content]
 
-Set Crop Mode to Content to enable auto-cropping of transparent PNGs
+Set **Crop Mode** to ***Content*** enabling auto-cropping of transparent PNGs to the subject.
 ![ApoRepainter](https://github.com/ApoloniArt/ApoRepainter/blob/main/assets/autocropPNG.jpg)
