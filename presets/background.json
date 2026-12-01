@@ -1,0 +1,81 @@
+{
+ "v": 1,
+ "tool": "background",
+ "slots": [
+  {
+   "name": "Banner / flat graphic",
+   "values": {
+    "bg_mode": "auto",
+    "direction": "auto",
+    "tolerance": 0.05,
+    "solid_threshold": 0.95,
+    "decontaminate": true,
+    "scope": "global",
+    "holes": "keep",
+    "leak_guard": 0,
+    "hole_min_size": 1000,
+    "invert_mask": false
+   }
+  },
+  {
+   "name": "Light subject on dark (lighter only)",
+   "values": {
+    "bg_mode": "auto",
+    "direction": "lighter",
+    "tolerance": 0.05,
+    "solid_threshold": 0.95,
+    "decontaminate": true,
+    "scope": "global",
+    "holes": "keep",
+    "leak_guard": 0,
+    "hole_min_size": 1000,
+    "invert_mask": false
+   }
+  },
+  {
+   "name": "Photo on black",
+   "values": {
+    "bg_mode": "auto",
+    "direction": "auto",
+    "tolerance": 0.08,
+    "solid_threshold": 0.15,
+    "decontaminate": true,
+    "scope": "border_connected",
+    "holes": "keep",
+    "leak_guard": 4,
+    "hole_min_size": 1000,
+    "invert_mask": false
+   }
+  },
+  {
+   "name": "Clear enclosed gaps (1000 px+)",
+   "values": {
+    "bg_mode": "auto",
+    "direction": "auto",
+    "tolerance": 0.05,
+    "solid_threshold": 0.95,
+    "decontaminate": true,
+    "scope": "global",
+    "holes": "remove",
+    "leak_guard": 0,
+    "hole_min_size": 1000,
+    "invert_mask": false
+   }
+  },
+  {
+   "name": "Wider tolerance (soft backgrounds)",
+   "values": {
+    "bg_mode": "auto",
+    "direction": "auto",
+    "tolerance": 0.12,
+    "solid_threshold": 0.85,
+    "decontaminate": true,
+    "scope": "global",
+    "holes": "keep",
+    "leak_guard": 0,
+    "hole_min_size": 1000,
+    "invert_mask": false
+   }
+  }
+ ]
+}

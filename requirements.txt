@@ -1,0 +1,2 @@
+# Pillow already comes with ComfyUI (torch and numpy too); listed so pyproject.toml and this file agree.
+Pillow>=9.0.0

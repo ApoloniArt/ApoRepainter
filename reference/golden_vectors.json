@@ -1,0 +1,286 @@
+[
+  {
+    "name": "background itself -> transparent",
+    "bg": [
+      252,
+      253,
+      249
+    ],
+    "pixel": [
+      252,
+      253,
+      249
+    ],
+    "params": {},
+    "alpha": 0.0,
+    "fg": [
+      252.0,
+      253.0,
+      249.0
+    ]
+  },
+  {
+    "name": "solid purple on near-white -> opaque, colour kept",
+    "bg": [
+      252,
+      253,
+      249
+    ],
+    "pixel": [
+      122,
+      0,
+      224
+    ],
+    "params": {},
+    "alpha": 1.0,
+    "fg": [
+      122.0,
+      0.0,
+      224.0
+    ]
+  },
+  {
+    "name": "50% purple over near-white -> alpha 0.5, colour un-mixed to purple",
+    "bg": [
+      252,
+      253,
+      249
+    ],
+    "pixel": [
+      187.0,
+      126.5,
+      236.5
+    ],
+    "params": {},
+    "alpha": 0.5,
+    "fg": [
+      122.0,
+      0.0,
+      224.0
+    ]
+  },
+  {
+    "name": "brighter-than-bg noise ignored (headroom guard)",
+    "bg": [
+      252,
+      253,
+      249
+    ],
+    "pixel": [
+      255,
+      255,
+      255
+    ],
+    "params": {},
+    "alpha": 0.0,
+    "fg": [
+      255.0,
+      255.0,
+      255.0
+    ]
+  },
+  {
+    "name": "faint darker noise below tolerance -> transparent",
+    "bg": [
+      252,
+      253,
+      249
+    ],
+    "pixel": [
+      248,
+      250,
+      246
+    ],
+    "params": {},
+    "alpha": 0.0,
+    "fg": [
+      0.0,
+      64.0,
+      60.0
+    ]
+  },
+  {
+    "name": "green logo colour on near-white",
+    "bg": [
+      252,
+      253,
+      249
+    ],
+    "pixel": [
+      0,
+      150,
+      20
+    ],
+    "params": {},
+    "alpha": 1.0,
+    "fg": [
+      0.0,
+      150.0,
+      20.0
+    ]
+  },
+  {
+    "name": "mid-grey bg, brighter pixel (both directions)",
+    "bg": [
+      128,
+      128,
+      128
+    ],
+    "pixel": [
+      255,
+      128,
+      128
+    ],
+    "params": {},
+    "alpha": 1.0,
+    "fg": [
+      255.0,
+      128.0,
+      128.0
+    ]
+  },
+  {
+    "name": "mid-grey bg, darker pixel (both directions)",
+    "bg": [
+      128,
+      128,
+      128
+    ],
+    "pixel": [
+      0,
+      128,
+      128
+    ],
+    "params": {},
+    "alpha": 1.0,
+    "fg": [
+      0.0,
+      128.0,
+      128.0
+    ]
+  },
+  {
+    "name": "black bg, 50% red -> alpha ~0.50, colour un-mixed to full red",
+    "bg": [
+      0,
+      0,
+      0
+    ],
+    "pixel": [
+      128,
+      0,
+      0
+    ],
+    "params": {},
+    "alpha": 0.5022,
+    "fg": [
+      255.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "name": "black bg, dark noise below tolerance -> transparent",
+    "bg": [
+      2,
+      2,
+      2
+    ],
+    "pixel": [
+      10,
+      0,
+      0
+    ],
+    "params": {},
+    "alpha": 0.0,
+    "fg": [
+      255.0,
+      0.0,
+      0.0
+    ]
+  },
+  {
+    "name": "green-screen bg (0,255,0), pure green -> transparent",
+    "bg": [
+      0,
+      255,
+      0
+    ],
+    "pixel": [
+      0,
+      255,
+      0
+    ],
+    "params": {},
+    "alpha": 0.0,
+    "fg": [
+      0.0,
+      255.0,
+      0.0
+    ]
+  },
+  {
+    "name": "green-screen bg, red subject -> opaque",
+    "bg": [
+      0,
+      255,
+      0
+    ],
+    "pixel": [
+      200,
+      20,
+      20
+    ],
+    "params": {},
+    "alpha": 0.9684,
+    "fg": [
+      217.02,
+      0.0,
+      21.7
+    ]
+  },
+  {
+    "name": "direction forced darker on mid-grey, brighter pixel ignored",
+    "bg": [
+      128,
+      128,
+      128
+    ],
+    "pixel": [
+      255,
+      128,
+      128
+    ],
+    "params": {
+      "direction": "darker"
+    },
+    "alpha": 0.0,
+    "fg": [
+      255.0,
+      128.0,
+      128.0
+    ]
+  },
+  {
+    "name": "tolerance 0 on near-white keeps faint ink",
+    "bg": [
+      252,
+      253,
+      249
+    ],
+    "pixel": [
+      248,
+      250,
+      246
+    ],
+    "params": {
+      "tolerance": 0.0
+    },
+    "alpha": 0.0167,
+    "fg": [
+      0.0,
+      64.0,
+      60.0
+    ]
+  }
+]

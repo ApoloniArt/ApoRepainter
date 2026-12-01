@@ -1,0 +1,17 @@
+[project]
+name = "aporepainter"
+description = "Background removal (colour-to-alpha), object erase and exact-size crop tools for ComfyUI, with an in-node image editor."
+version = "0.8.1"
+license = { file = "LICENSE" }
+dependencies = [
+    "Pillow>=9.0.0",
+]
+
+[project.urls]
+Repository = "https://github.com/apoloniart/ApoRepainter"
+
+[tool.comfy]
+PublisherId = "apoloniart"
+DisplayName = "ApoRepainter"
+Icon = ""
+Tags = ["image", "background-removal", "alpha", "transparency", "inpaint", "erase", "crop", "editor"]

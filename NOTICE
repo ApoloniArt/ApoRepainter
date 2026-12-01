@@ -1,0 +1,17 @@
+ApoRepainter
+Copyright (c) 2026 Apolonia (ApoloniArt)
+
+ApoRepainter is released under the MIT License (see LICENSE). This NOTICE adds no extra
+legal restriction; it is a polite request.
+
+Please keep the copyright notice in LICENSE intact. If you build on ApoRepainter, please
+credit "ApoRepainter by ApoloniArt" and link to the repository:
+https://github.com/ApoloniArt/ApoRepainter
+
+GitHub: https://github.com/ApoloniArt
+
+Third-party material bundled in web/
+-----------------------------------
+Bitcount Ink (static weight 500), used for the node banner title.
+Copyright 2024 The Bitcount Project Authors (https://github.com/petrvanblokland/TYPETR-Bitcount)
+Licensed under the SIL Open Font License 1.1 - the full text is in web/fonts/OFL.txt.

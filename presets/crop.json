@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "tool": "crop",
+ "slots": [
+  {
+   "name": "To content (12 px padding)",
+   "values": {
+    "crop_mode": "content",
+    "content_pad": 12,
+    "outward_fill": "transparent",
+    "fill_color": "#000000",
+    "snap_multiple": 1
+   }
+  },
+  {
+   "name": "To content (tight, 0 px)",
+   "values": {
+    "crop_mode": "content",
+    "content_pad": 0,
+    "outward_fill": "transparent",
+    "fill_color": "#000000",
+    "snap_multiple": 1
+   }
+  },
+  {
+   "name": "1792 x 1024, centred",
+   "values": {
+    "crop_mode": "manual",
+    "content_pad": 12,
+    "outward_fill": "transparent",
+    "fill_color": "#000000",
+    "snap_multiple": 1
+   },
+   "recipe": {
+    "w": 1792,
+    "h": 1024,
+    "anchor": "c"
+   }
+  },
+  {
+   "name": "1920 x 1080, centred",
+   "values": {
+    "crop_mode": "manual",
+    "content_pad": 12,
+    "outward_fill": "transparent",
+    "fill_color": "#000000",
+    "snap_multiple": 1
+   },
+   "recipe": {
+    "w": 1920,
+    "h": 1080,
+    "anchor": "c"
+   }
+  },
+  {
+   "name": "Square 1024 x 1024, centred",
+   "values": {
+    "crop_mode": "manual",
+    "content_pad": 12,
+    "outward_fill": "transparent",
+    "fill_color": "#000000",
+    "snap_multiple": 1
+   },
+   "recipe": {
+    "w": 1024,
+    "h": 1024,
+    "anchor": "c"
+   }
+  }
+ ]
+}

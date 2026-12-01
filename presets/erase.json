@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "tool": "erase",
+ "slots": [
+  {
+   "name": "Auto (default)",
+   "values": {
+    "erase_method": "auto",
+    "erase_feather": 6,
+    "erase_grain": true
+   }
+  },
+  {
+   "name": "Smooth: plain areas, skies",
+   "values": {
+    "erase_method": "smooth",
+    "erase_feather": 6,
+    "erase_grain": true
+   }
+  },
+  {
+   "name": "Smooth: clean, no grain (art)",
+   "values": {
+    "erase_method": "smooth",
+    "erase_feather": 4,
+    "erase_grain": false
+   }
+  },
+  {
+   "name": "Texture: patterns, fabric",
+   "values": {
+    "erase_method": "texture",
+    "erase_feather": 4,
+    "erase_grain": true
+   }
+  },
+  {
+   "name": "Soft blend (wide feather)",
+   "values": {
+    "erase_method": "auto",
+    "erase_feather": 16,
+    "erase_grain": true
+   }
+  }
+ ]
+}

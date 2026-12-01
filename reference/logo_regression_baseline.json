@@ -1,0 +1,733 @@
+[
+ {
+  "file": "Ideo4-base_00842_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   252.0,
+   251.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.11733,
+  "opaque_frac": 0.11481,
+  "partial_frac": 0.00609,
+  "alpha_sha1": "06f8a69ab037"
+ },
+ {
+  "file": "Ideo4-base_00843_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.1059,
+  "opaque_frac": 0.10224,
+  "partial_frac": 0.0081,
+  "alpha_sha1": "e52a4ea2a06c"
+ },
+ {
+  "file": "Ideo4-base_00844_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   251.0,
+   253.0,
+   250.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.2066,
+  "opaque_frac": 0.20284,
+  "partial_frac": 0.00798,
+  "alpha_sha1": "2a4a62785681"
+ },
+ {
+  "file": "Ideo4-base_00845_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9949,
+  "alpha_mean": 0.09834,
+  "opaque_frac": 0.09436,
+  "partial_frac": 0.00819,
+  "alpha_sha1": "10a9615deeeb"
+ },
+ {
+  "file": "Ideo4-base_00846_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09627,
+  "opaque_frac": 0.09275,
+  "partial_frac": 0.00711,
+  "alpha_sha1": "5e8d58562c4f"
+ },
+ {
+  "file": "Ideo4-base_00847_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9986,
+  "alpha_mean": 0.09159,
+  "opaque_frac": 0.08861,
+  "partial_frac": 0.00756,
+  "alpha_sha1": "290d113b06d8"
+ },
+ {
+  "file": "Ideo4-base_00848_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9966,
+  "alpha_mean": 0.08504,
+  "opaque_frac": 0.08176,
+  "partial_frac": 0.00712,
+  "alpha_sha1": "1cbfeb1ef4a9"
+ },
+ {
+  "file": "Ideo4-base_00849_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09123,
+  "opaque_frac": 0.08767,
+  "partial_frac": 0.00791,
+  "alpha_sha1": "ab990afcb660"
+ },
+ {
+  "file": "Ideo4-base_00850_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9993,
+  "alpha_mean": 0.09012,
+  "opaque_frac": 0.08693,
+  "partial_frac": 0.00715,
+  "alpha_sha1": "f41a70fa1cac"
+ },
+ {
+  "file": "Ideo4-base_00851_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09609,
+  "opaque_frac": 0.09278,
+  "partial_frac": 0.00731,
+  "alpha_sha1": "15d2afd31e91"
+ },
+ {
+  "file": "Ideo4-base_00852_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.1061,
+  "opaque_frac": 0.10255,
+  "partial_frac": 0.0073,
+  "alpha_sha1": "e6259680af67"
+ },
+ {
+  "file": "Ideo4-base_00853_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9959,
+  "alpha_mean": 0.10028,
+  "opaque_frac": 0.09651,
+  "partial_frac": 0.00767,
+  "alpha_sha1": "6f6244f79b5e"
+ },
+ {
+  "file": "Ideo4-base_00854_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9996,
+  "alpha_mean": 0.104,
+  "opaque_frac": 0.10088,
+  "partial_frac": 0.00712,
+  "alpha_sha1": "dd8d4bfc764e"
+ },
+ {
+  "file": "Ideo4-base_00855_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9976,
+  "alpha_mean": 0.12549,
+  "opaque_frac": 0.12237,
+  "partial_frac": 0.00751,
+  "alpha_sha1": "46cd9d1cb124"
+ },
+ {
+  "file": "Ideo4-base_00856_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   251.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.14948,
+  "opaque_frac": 0.14625,
+  "partial_frac": 0.00676,
+  "alpha_sha1": "9f52545f86fd"
+ },
+ {
+  "file": "Ideo4-base_00857_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09092,
+  "opaque_frac": 0.08743,
+  "partial_frac": 0.00754,
+  "alpha_sha1": "f7cfe060f251"
+ },
+ {
+  "file": "Ideo4-base_00858_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   251.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9901,
+  "alpha_mean": 0.12645,
+  "opaque_frac": 0.12284,
+  "partial_frac": 0.00762,
+  "alpha_sha1": "380d9b132a64"
+ },
+ {
+  "file": "Ideo4-base_00859_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9989,
+  "alpha_mean": 0.10046,
+  "opaque_frac": 0.09739,
+  "partial_frac": 0.00691,
+  "alpha_sha1": "7830068bbc4a"
+ },
+ {
+  "file": "Ideo4-base_00860_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9979,
+  "alpha_mean": 0.09779,
+  "opaque_frac": 0.09467,
+  "partial_frac": 0.00677,
+  "alpha_sha1": "eb113b388e73"
+ },
+ {
+  "file": "Ideo4-base_00861_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.10493,
+  "opaque_frac": 0.10106,
+  "partial_frac": 0.00822,
+  "alpha_sha1": "e524da1a4e01"
+ },
+ {
+  "file": "Ideo4-base_00862_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   250.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09624,
+  "opaque_frac": 0.09313,
+  "partial_frac": 0.00693,
+  "alpha_sha1": "f3f586291ec0"
+ },
+ {
+  "file": "Ideo4-base_00863_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09633,
+  "opaque_frac": 0.09287,
+  "partial_frac": 0.00697,
+  "alpha_sha1": "907430646ea8"
+ },
+ {
+  "file": "Ideo4-base_00864_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   248.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09947,
+  "opaque_frac": 0.09634,
+  "partial_frac": 0.00732,
+  "alpha_sha1": "8a29ab444f35"
+ },
+ {
+  "file": "Ideo4-base_00865_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9931,
+  "alpha_mean": 0.12744,
+  "opaque_frac": 0.12408,
+  "partial_frac": 0.00737,
+  "alpha_sha1": "aebc18bdacdf"
+ },
+ {
+  "file": "Ideo4-base_00866_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9992,
+  "alpha_mean": 0.09688,
+  "opaque_frac": 0.09358,
+  "partial_frac": 0.00722,
+  "alpha_sha1": "c2584ed06b34"
+ },
+ {
+  "file": "Ideo4-base_00867_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   250.0
+  ],
+  "confidence": 0.9985,
+  "alpha_mean": 0.09431,
+  "opaque_frac": 0.09034,
+  "partial_frac": 0.008,
+  "alpha_sha1": "6779cd34e297"
+ },
+ {
+  "file": "Ideo4-base_00868_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9988,
+  "alpha_mean": 0.09303,
+  "opaque_frac": 0.08957,
+  "partial_frac": 0.00711,
+  "alpha_sha1": "9c0eb6e15b65"
+ },
+ {
+  "file": "Ideo4-base_00869_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9968,
+  "alpha_mean": 0.0481,
+  "opaque_frac": 0.04423,
+  "partial_frac": 0.00772,
+  "alpha_sha1": "2819d8989753"
+ },
+ {
+  "file": "Ideo4-base_00870_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9936,
+  "alpha_mean": 0.09248,
+  "opaque_frac": 0.08904,
+  "partial_frac": 0.00739,
+  "alpha_sha1": "4647ff5dfeb0"
+ },
+ {
+  "file": "Ideo4-base_00871_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09909,
+  "opaque_frac": 0.09608,
+  "partial_frac": 0.00725,
+  "alpha_sha1": "c3578dfe2937"
+ },
+ {
+  "file": "Ideo4-base_00872_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9995,
+  "alpha_mean": 0.06931,
+  "opaque_frac": 0.06584,
+  "partial_frac": 0.00739,
+  "alpha_sha1": "71f7fa3c8028"
+ },
+ {
+  "file": "Ideo4-base_00873_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09301,
+  "opaque_frac": 0.08996,
+  "partial_frac": 0.00718,
+  "alpha_sha1": "3560d2d0776b"
+ },
+ {
+  "file": "Ideo4-base_00874_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.09769,
+  "opaque_frac": 0.09401,
+  "partial_frac": 0.00866,
+  "alpha_sha1": "b6967945ab5c"
+ },
+ {
+  "file": "Ideo4-base_00875_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   250.0
+  ],
+  "confidence": 0.9994,
+  "alpha_mean": 0.0885,
+  "opaque_frac": 0.08557,
+  "partial_frac": 0.00685,
+  "alpha_sha1": "dfe5f59e069e"
+ },
+ {
+  "file": "Ideo4-base_00876_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9923,
+  "alpha_mean": 0.09782,
+  "opaque_frac": 0.09387,
+  "partial_frac": 0.008,
+  "alpha_sha1": "cddc4fac97c7"
+ },
+ {
+  "file": "Ideo4-base_00877_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9957,
+  "alpha_mean": 0.07967,
+  "opaque_frac": 0.07623,
+  "partial_frac": 0.00755,
+  "alpha_sha1": "0cdc8d6df0ed"
+ },
+ {
+  "file": "Ideo4-base_00878_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9999,
+  "alpha_mean": 0.0516,
+  "opaque_frac": 0.04867,
+  "partial_frac": 0.00697,
+  "alpha_sha1": "e7b45f27dbf7"
+ },
+ {
+  "file": "Ideo4-base_00879_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9997,
+  "alpha_mean": 0.08315,
+  "opaque_frac": 0.08004,
+  "partial_frac": 0.00725,
+  "alpha_sha1": "741b5296f86f"
+ },
+ {
+  "file": "Ideo4-base_00880_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.10433,
+  "opaque_frac": 0.10126,
+  "partial_frac": 0.00694,
+  "alpha_sha1": "dd59daf4c6b0"
+ },
+ {
+  "file": "Ideo4-base_00881_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   251.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 1.0,
+  "alpha_mean": 0.11858,
+  "opaque_frac": 0.11532,
+  "partial_frac": 0.00756,
+  "alpha_sha1": "a4c7853c5ce0"
+ },
+ {
+  "file": "Ideo4-base_00882_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9931,
+  "alpha_mean": 0.09652,
+  "opaque_frac": 0.09269,
+  "partial_frac": 0.00849,
+  "alpha_sha1": "7f2d08d4a838"
+ },
+ {
+  "file": "Ideo4-base_00883_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   251.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9993,
+  "alpha_mean": 0.10998,
+  "opaque_frac": 0.107,
+  "partial_frac": 0.00717,
+  "alpha_sha1": "b07c127fbf0f"
+ },
+ {
+  "file": "Ideo4-base_00884_.png",
+  "size": [
+   2400,
+   720
+  ],
+  "bg": [
+   252.0,
+   253.0,
+   249.0
+  ],
+  "confidence": 0.9964,
+  "alpha_mean": 0.08684,
+  "opaque_frac": 0.08386,
+  "partial_frac": 0.00688,
+  "alpha_sha1": "964719c909b9"
+ }
+]
