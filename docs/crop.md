@@ -1,6 +1,6 @@
 # Crop
 
-Exact-size crop with each side moved independently inward. Outward enables an outpaint feature on images & transparent PNGs.
+Exact-size crop with each side moved independently inward by manually dragging the 8 handles. Outward enables an outpaint feature on images & transparent PNGs.
 ![ApoRepainter](https://github.com/ApoloniArt/ApoRepainter/blob/main/assets/crop.jpg)
 
 ## How to use
@@ -15,3 +15,18 @@ Exact-size crop with each side moved independently inward. Outward enables an ou
 - **snap_multiple:** the handles snap the final size to a multiple of this (for example 16 for Ideogram 4).
 
 Starter presets: *To content (12 px padding)*, *To content (tight, 0 px)*, *1792 x 1024, centred*, *1920 x 1080, centred*, *Square 1024 x 1024, centred*. An exact-size preset works out the crop values for whatever picture is loaded (see [Presets](presets.md)).
+
+# Outpaint
+
+Extend the area beyond the image to enable a simple background outpaint.
+![ApoRepainter](https://github.com/ApoloniArt/ApoRepainter/blob/main/assets/outpaint.jpg)
+
+# Outpaint PNG
+
+Extend the area beyond the transparent background to enable a simple outpaint.
+![ApoRepainter](https://github.com/ApoloniArt/ApoRepainter/blob/main/assets/outpaintPNG.jpg)
+
+# Auto-crop [Crop to Content]
+
+Set Crop Mode to Content to enable auto-cropping of transparent PNGs
+![ApoRepainter](https://github.com/ApoloniArt/ApoRepainter/blob/main/assets/autocropPNG.jpg)
