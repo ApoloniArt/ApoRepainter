@@ -23,7 +23,7 @@ Extend the area beyond the image to enable a simple background outpaint.
 
 # Outpaint PNG
 
-Extend the area beyond the transparent background to enable a simple outpaint.
+Extend the area beyond the transparent background to enable a simple transparent outpaint.
 ![ApoRepainter](https://github.com/ApoloniArt/ApoRepainter/blob/main/assets/outpaintPNG.jpg)
 
 # Auto-crop [Crop to Content]
