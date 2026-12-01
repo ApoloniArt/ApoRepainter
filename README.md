@@ -13,7 +13,7 @@
   <a href="https://ko-fi.com/apoloniart"><img alt="Ko-fi" src="https://img.shields.io/badge/Ko--fi-Support-F16061?logo=ko-fi&logoColor=white&style=flat"></a>
 </p>
 
-![ApoRepainter](assets/aporepainter.jpg)
+![ApoRepainter](https://github.com/ApoloniArt/ApoRepainter/blob/main/assets/ApoRepainter.png)
 <h3 align="center">One node, three independent tools, one visual editor. Pick a tool, run it, and chain more nodes for more steps.</h3>
 
 ## **🧬<ins>Tools</ins>**
