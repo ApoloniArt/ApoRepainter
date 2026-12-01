@@ -1,6 +1,7 @@
 # RemBG (tool `background`)
 
 Removes a flat colour background and gives true transparency using colour-to-alpha: pixels close to the background colour become transparent, pixels far from it stay opaque, and edge pixels are un-mixed from the background colour so there is no halo.
+![ApoRepainter](assets/aporepainter.jpg)
 
 ## How to use
 1. Pick the **RemBG** tab. With `bg_mode = auto` the node reads the background colour from the picture's border; press **Auto-detect** to see it. For `manual`, press **Eyedropper** and click the colour on the picture, or type `#rrggbb`.
