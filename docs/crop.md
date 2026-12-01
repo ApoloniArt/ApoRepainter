@@ -1,6 +1,6 @@
 # Crop
 
-Exact-size crop with each side moved independently, inward or outward.
+Exact-size crop with each side moved independently inward. Outward enables an outpaint feature on images & transparent PNGs.
 
 ## How to use
 - Drag the eight handles on the picture (hold **Alt** to ignore the snap). Pull a handle outside the picture to add area (negative values).
