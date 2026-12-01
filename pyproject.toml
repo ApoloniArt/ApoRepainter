@@ -1,7 +1,7 @@
 [project]
 name = "aporepainter"
 description = "Background removal (colour-to-alpha), object erase and exact-size crop tools for ComfyUI, with an in-node image editor."
-version = "0.8.1"
+version = "0.8.2"
 license = { file = "LICENSE" }
 dependencies = [
     "Pillow>=9.0.0",
