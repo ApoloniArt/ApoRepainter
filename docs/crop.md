@@ -1,6 +1,6 @@
 # Crop
 
-Exact-size crop with each side moved independently inward by manually dragging the 8 handles. Outward enables an outpaint feature on images & transparent PNGs.
+Exact-size Cropping | Background Outpaint | Transparent Outpaint | Auto-crop PNGs
 ![ApoRepainter](https://github.com/ApoloniArt/ApoRepainter/blob/main/assets/crop.jpg)
 
 ## How to use
