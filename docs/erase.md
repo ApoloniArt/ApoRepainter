@@ -1,6 +1,7 @@
 # Erase
 
 Click-and-erase: a circle removes a spot or object, and the area is rebuilt from its surroundings.
+This is designed for simple object erase, and works best in small incremental passes.
 
 ## How to use
 1. Pick the **Erase** tab. Click or drag on the picture to place the circle.
