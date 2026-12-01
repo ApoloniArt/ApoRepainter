@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.2 - Crop to content shows the cropped size
+- Fixed: with Crop mode = content, the size label on the crop frame and the Width x Height boxes showed the original picture size
+  instead of the cropped size. They now show the real cropped size (the Before -> After readout was already right).
+- JS only: a hard refresh (Ctrl+Shift+R) is enough, no restart needed.
+
 ## 0.8.1 - README in the ApoDesign style
 - The README is rewritten in the same style as the ApoDesign README (centred title, badge block, picture slot, tools table, Presets, Installation, Check your Install, Quick Start, Attribution), and the detail moved into a `docs` folder with one page per tool, the editor, presets, images and masks, and testing. The picture the README shows goes in `assets/aporepainter.jpg` (added by hand).
 - Nothing in the node itself changed: no restart needed.
