@@ -324,6 +324,17 @@ def main():
         check(size_hdr == "512x256", "server result size equals the readout (%s)" % size_hdr)
         pg.screenshot(path=os.path.join(HERE, "editor_crop_result.png"))
         pg.click("text=Show frame")
+        # content mode: the frame label and the Width x Height boxes must show the content crop, not the typed 0 values
+        pg.evaluate("""(()=>{const S=document.querySelector('.apo-ed').__apoState;
+          ['crop_left','crop_top','crop_right','crop_bottom'].forEach(k=>{window.n.widgets.find(w=>w.name===k).value=0});
+          window.n.widgets.find(w=>w.name==='crop_mode').value='content';
+          S.resultMeta={w:600,h:420,crop:{left:10,top:20,right:30,bottom:40,w2:600,h2:420}};
+          S.refreshers.crop(); S.refreshers.exact(); })()""")
+        pg.wait_for_timeout(200)
+        check(pg.evaluate("document.querySelector('.apo-ed').__apoState.cropSize()") == [600, 420], "content mode: the frame label size is the content crop")
+        wh = pg.evaluate("[0,1].map(i=>document.querySelectorAll(\".apo-side input[max='16384']\")[i].value)")
+        check(wh == ["600", "420"], "content mode: Width x Height boxes show the content crop (%s)" % wh)
+        pg.evaluate("window.n.widgets.find(w=>w.name==='crop_mode').value='manual'; document.querySelector('.apo-ed').__apoState.resultMeta=null")
 
         # ---- erase tool: circle, Erase, undo/redo, clear, mismatch
         pg.click(".apo-tab >> text=Erase")
